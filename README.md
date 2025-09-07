@@ -1,2 +1,2 @@
-# project
+# projects
 creating the new projects
